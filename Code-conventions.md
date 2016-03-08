@@ -1,4 +1,3 @@
-#Coding conventions
 Kindly adhere to the following conventions throughout this project.
 
 * All file names to be lower cased. For example - main.js, appLayout.js, todoReducerFrame.js
